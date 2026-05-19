@@ -1,10 +1,11 @@
 public class Main {
-    public static void Main(String[] args) throws Exception {
-        Daftar Dokterr = new Dokter("Dr. Intan", "Spesialis Penyakit Dalam");
-        Daftar Dokters = new Dokter("Dr. Tata", "Orthopedi");
+    public static void main(String[] args) {
 
-        Daftar Pasienn = new Pasien("Eila", 20);
-        Daftar Pasiens = new Pasien("Sammy", 25);
+        Dokter Dokterr = new Dokter("Dr. Intan", "Spesialis Penyakit Dalam");
+        Dokter Dokters = new Dokter("Dr. Tata", "Orthopedi");
+
+        Pasien Pasienn = new Pasien("Eila", 20);
+        Pasien Pasiens = new Pasien("Sammy", 25);
 
         Dokterr.periksa(Pasienn);
 
@@ -15,7 +16,7 @@ public class Main {
 
         rs.tampilkanDokter();
         rs.tampilkanRuang();
-        
+
         rs = null;
     }
 }

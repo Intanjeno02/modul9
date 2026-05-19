@@ -8,8 +8,8 @@ public class RSSehat {
     public RSSehat(String nama) {
         this.nama = nama;
         this.daftarRuang = new Ruang[2];
-        this.daftarRuang[0] = new Ruang(1, 10);
-        this.daftarRuang[1] = new Ruang(2, 15);
+        this.daftarRuang[0] = new Ruang("R001", 10);
+        this.daftarRuang[1] = new Ruang("R002", 15);
         this.daftarDokter = new ArrayList<>();
     }
 
