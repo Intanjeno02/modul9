@@ -1,13 +1,13 @@
 public class Mesin {
     private String noSeri;
-    private int Kapasitas;
+    private int kapasitas;
 
     public Mesin(String noSeri, int kapasitas) {
         this.noSeri = noSeri;
-        this.Kapasitas = Kapasitas;
+        this.kapasitas = kapasitas;
     }
 
     public void tampilkanDetail() {
-        System.out.println("Mesin (" + noSeri+ ", " + Kapasitas + " CC)");
+        System.out.println("Mesin (" + noSeri + ", " + kapasitas + " CC)");
     }
 }

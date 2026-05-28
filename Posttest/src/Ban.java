@@ -5,7 +5,7 @@ public class Ban {
     public Ban(String merk, int ukuran) {
         this.merk = merk;
         this.ukuran = ukuran;
-    } 
+    }
 
     public String getSpesifikasi() {
         return "Merk: " + merk + ", Ring: " + ukuran;

@@ -8,6 +8,7 @@ public class Main {
         Pasien Pasiens = new Pasien("Sammy", 25);
 
         Dokterr.periksa(Pasienn);
+        
 
         RSSehat rs = new RSSehat("RS Sehat");
 
